@@ -42,9 +42,9 @@
   <img src="https://cdn.simpleicons.org/python/3776AB" height="45" width="55" alt="Python" />
   <img src="https://cdn.simpleicons.org/typescript/3178C6" height="45" width="55" alt="TypeScript" />
   <img src="https://cdn.simpleicons.org/fastapi/009688" height="45" width="55" alt="FastAPI" />
-  <img src="https://cdn.simpleicons.org/langchain/1C3C3C" height="45" width="55" alt="LangChain" />
-  <img src="https://cdn.simpleicons.org/langgraph/1C3C3C" height="45" width="55" alt="LangGraph" />
-  <img src="https://cdn.simpleicons.org/modelcontextprotocol/000000" height="45" width="55" alt="MCP" />
+  <img src="https://cdn.simpleicons.org/langchain/768390" height="45" width="55" alt="LangChain" />
+  <img src="https://cdn.simpleicons.org/langgraph/768390" height="45" width="55" alt="LangGraph" />
+  <img src="https://cdn.simpleicons.org/modelcontextprotocol/768390" height="45" width="55" alt="MCP" />
   <img src="https://cdn.simpleicons.org/huggingface/FFD21E" height="45" width="55" alt="Hugging Face" />
   <img src="https://cdn.simpleicons.org/pytorch/EE4C2C" height="45" width="55" alt="PyTorch" />
   <img src="https://cdn.simpleicons.org/mlflow/0194E2" height="45" width="55" alt="MLflow" />
