@@ -1,0 +1,150 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" role="img" aria-labelledby="t d">
+<title id="t">Divyansh Rana. I build LLM systems, measure them and improve them.</title>
+<desc id="d">A map of dots representing documents. A query lands in the middle and its five nearest matches light up.</desc>
+<style>
+text{font-family:"Avenir Next","Segoe UI",Ubuntu,"Helvetica Neue",sans-serif;fill:#fff}
+.line{stroke:#ffc145;stroke-width:2;stroke-dasharray:1;animation:draw .5s ease-out both}
+.hit{fill:#ffc145;animation:show .3s ease-out both}
+.ring{fill:none;stroke:#ffc145;stroke-width:2;opacity:0;animation:ping 1.6s ease-out .5s 1 both}
+@keyframes draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+@keyframes show{from{opacity:0}to{opacity:1}}
+@keyframes ping{0%{r:8px;opacity:.9}100%{r:120px;opacity:0}}
+@media (prefers-reduced-motion:reduce){.line,.hit,.ring{animation:none}}
+</style>
+<rect width="1200" height="360" rx="14" fill="#000"/>
+<circle cx="872" cy="195" r="5" fill="#7d8590"/>
+<circle cx="869" cy="163" r="5" fill="#7d8590"/>
+<circle cx="945" cy="184" r="5" fill="#7d8590"/>
+<circle cx="950" cy="160" r="5" fill="#7d8590"/>
+<circle cx="911" cy="230" r="5" fill="#7d8590"/>
+<circle cx="859" cy="148" r="5" fill="#7d8590"/>
+<circle cx="875" cy="224" r="5" fill="#7d8590"/>
+<circle cx="913" cy="120" r="5" fill="#7d8590"/>
+<circle cx="962" cy="195" r="5" fill="#7d8590"/>
+<circle cx="867" cy="130" r="5" fill="#7d8590"/>
+<circle cx="852" cy="229" r="5" fill="#7d8590"/>
+<circle cx="939" cy="246" r="5" fill="#7d8590"/>
+<circle cx="975" cy="147" r="5" fill="#7d8590"/>
+<circle cx="936" cy="107" r="5" fill="#7d8590"/>
+<circle cx="981" cy="192" r="5" fill="#7d8590"/>
+<circle cx="846" cy="124" r="5" fill="#7d8590"/>
+<circle cx="969" cy="230" r="5" fill="#7d8590"/>
+<circle cx="824" cy="198" r="5" fill="#7d8590"/>
+<circle cx="871" cy="258" r="5" fill="#7d8590"/>
+<circle cx="979" cy="128" r="5" fill="#7d8590"/>
+<circle cx="900" cy="269" r="5" fill="#7d8590"/>
+<circle cx="873" cy="91" r="5" fill="#7d8590"/>
+<circle cx="808" cy="168" r="5" fill="#7d8590"/>
+<circle cx="966" cy="103" r="5" fill="#7d8590"/>
+<circle cx="989" cy="235" r="5" fill="#7d8590"/>
+<circle cx="980" cy="250" r="5" fill="#7d8590"/>
+<circle cx="828" cy="108" r="5" fill="#7d8590"/>
+<circle cx="998" cy="128" r="5" fill="#7d8590"/>
+<circle cx="811" cy="128" r="5" fill="#7d8590"/>
+<circle cx="829" cy="253" r="5" fill="#7d8590"/>
+<circle cx="1013" cy="180" r="5" fill="#7d8590"/>
+<circle cx="838" cy="271" r="5" fill="#7d8590"/>
+<circle cx="789" cy="193" r="5" fill="#7d8590"/>
+<circle cx="828" cy="87" r="5" fill="#7d8590"/>
+<circle cx="1023" cy="215" r="5" fill="#7d8590"/>
+<circle cx="802" cy="256" r="5" fill="#7d8590"/>
+<circle cx="853" cy="298" r="5" fill="#7d8590"/>
+<circle cx="1020" cy="240" r="5" fill="#7d8590"/>
+<circle cx="957" cy="298" r="5" fill="#7d8590"/>
+<circle cx="1035" cy="163" r="5" fill="#7d8590"/>
+<circle cx="793" cy="105" r="5" fill="#7d8590"/>
+<circle cx="1025" cy="118" r="5" fill="#7d8590"/>
+<circle cx="771" cy="163" r="5" fill="#7d8590"/>
+<circle cx="779" cy="127" r="5" fill="#7d8590"/>
+<circle cx="768" cy="192" r="5" fill="#7d8590"/>
+<circle cx="815" cy="72" r="5" fill="#7d8590"/>
+<circle cx="897" cy="318" r="5" fill="#7d8590"/>
+<circle cx="999" cy="282" r="5" fill="#7d8590"/>
+<circle cx="984" cy="294" r="5" fill="#7d8590"/>
+<circle cx="833" cy="53" r="5" fill="#7d8590"/>
+<circle cx="1035" cy="104" r="5" fill="#7d8590"/>
+<circle cx="969" cy="42" r="5" fill="#7d8590"/>
+<circle cx="1025" cy="270" r="5" fill="#7d8590"/>
+<circle cx="965" cy="319" r="5" fill="#7d8590"/>
+<circle cx="1002" cy="300" r="5" fill="#7d8590"/>
+<circle cx="799" cy="62" r="5" fill="#7d8590"/>
+<circle cx="833" cy="318" r="5" fill="#7d8590"/>
+<circle cx="813" cy="50" r="5" fill="#7d8590"/>
+<circle cx="747" cy="167" r="5" fill="#7d8590"/>
+<circle cx="1050" cy="242" r="5" fill="#7d8590"/>
+<circle cx="1061" cy="141" r="5" fill="#7d8590"/>
+<circle cx="777" cy="276" r="5" fill="#7d8590"/>
+<circle cx="779" cy="72" r="5" fill="#7d8590"/>
+<circle cx="792" cy="299" r="5" fill="#7d8590"/>
+<circle cx="743" cy="212" r="5" fill="#7d8590"/>
+<circle cx="756" cy="102" r="5" fill="#7d8590"/>
+<circle cx="1034" cy="286" r="5" fill="#7d8590"/>
+<circle cx="1050" cy="87" r="5" fill="#7d8590"/>
+<circle cx="1050" cy="276" r="5" fill="#7d8590"/>
+<circle cx="1079" cy="158" r="5" fill="#7d8590"/>
+<circle cx="1076" cy="221" r="5" fill="#7d8590"/>
+<circle cx="747" cy="259" r="5" fill="#7d8590"/>
+<circle cx="1072" cy="246" r="5" fill="#7d8590"/>
+<circle cx="1077" cy="119" r="5" fill="#7d8590"/>
+<circle cx="1086" cy="201" r="5" fill="#7d8590"/>
+<circle cx="1036" cy="312" r="5" fill="#7d8590"/>
+<circle cx="723" cy="224" r="5" fill="#7d8590"/>
+<circle cx="742" cy="85" r="5" fill="#7d8590"/>
+<circle cx="1058" cy="68" r="5" fill="#7d8590"/>
+<circle cx="1096" cy="162" r="5" fill="#7d8590"/>
+<circle cx="1074" cy="88" r="5" fill="#7d8590"/>
+<circle cx="767" cy="312" r="5" fill="#7d8590"/>
+<circle cx="1070" cy="277" r="5" fill="#7d8590"/>
+<circle cx="728" cy="259" r="5" fill="#7d8590"/>
+<circle cx="1060" cy="299" r="5" fill="#7d8590"/>
+<circle cx="747" cy="58" r="5" fill="#7d8590"/>
+<circle cx="762" cy="41" r="5" fill="#7d8590"/>
+<circle cx="1103" cy="194" r="5" fill="#7d8590"/>
+<circle cx="709" cy="135" r="5" fill="#7d8590"/>
+<circle cx="1072" cy="53" r="5" fill="#7d8590"/>
+<circle cx="1102" cy="258" r="5" fill="#7d8590"/>
+<circle cx="1107" cy="109" r="5" fill="#7d8590"/>
+<circle cx="1084" cy="295" r="5" fill="#7d8590"/>
+<circle cx="1062" cy="324" r="5" fill="#7d8590"/>
+<circle cx="1094" cy="280" r="5" fill="#7d8590"/>
+<circle cx="732" cy="306" r="5" fill="#7d8590"/>
+<circle cx="1093" cy="73" r="5" fill="#7d8590"/>
+<circle cx="728" cy="54" r="5" fill="#7d8590"/>
+<circle cx="705" cy="91" r="5" fill="#7d8590"/>
+<circle cx="748" cy="330" r="5" fill="#7d8590"/>
+<circle cx="1118" cy="129" r="5" fill="#7d8590"/>
+<circle cx="714" cy="70" r="5" fill="#7d8590"/>
+<circle cx="738" cy="35" r="5" fill="#7d8590"/>
+<circle cx="706" cy="274" r="5" fill="#7d8590"/>
+<circle cx="1124" cy="209" r="5" fill="#7d8590"/>
+<circle cx="1084" cy="315" r="5" fill="#7d8590"/>
+<circle cx="721" cy="321" r="5" fill="#7d8590"/>
+<circle cx="1126" cy="252" r="5" fill="#7d8590"/>
+<circle cx="682" cy="99" r="5" fill="#7d8590"/>
+<circle cx="705" cy="48" r="5" fill="#7d8590"/>
+<circle cx="1119" cy="284" r="5" fill="#7d8590"/>
+<circle cx="1123" cy="71" r="5" fill="#7d8590"/>
+<circle cx="1149" cy="199" r="5" fill="#7d8590"/>
+<circle cx="1115" cy="308" r="5" fill="#7d8590"/>
+<circle cx="692" cy="306" r="5" fill="#7d8590"/>
+<circle cx="1169" cy="163" r="5" fill="#7d8590"/>
+<circle cx="1165" cy="229" r="5" fill="#7d8590"/>
+<circle cx="1157" cy="261" r="5" fill="#7d8590"/>
+<circle cx="1154" cy="280" r="5" fill="#7d8590"/>
+<circle cx="1163" cy="322" r="5" fill="#7d8590"/>
+<circle class="ring" cx="905" cy="178" r="8"/>
+<line class="line" pathLength="1" style="animation-delay:1.20s" x1="905" y1="178" x2="872" y2="195"/>
+<circle class="hit" style="animation-delay:1.60s" cx="872" cy="195" r="8"/>
+<line class="line" pathLength="1" style="animation-delay:1.42s" x1="905" y1="178" x2="869" y2="163"/>
+<circle class="hit" style="animation-delay:1.82s" cx="869" cy="163" r="8"/>
+<line class="line" pathLength="1" style="animation-delay:1.64s" x1="905" y1="178" x2="945" y2="184"/>
+<circle class="hit" style="animation-delay:2.04s" cx="945" cy="184" r="8"/>
+<line class="line" pathLength="1" style="animation-delay:1.86s" x1="905" y1="178" x2="950" y2="160"/>
+<circle class="hit" style="animation-delay:2.26s" cx="950" cy="160" r="8"/>
+<line class="line" pathLength="1" style="animation-delay:2.08s" x1="905" y1="178" x2="911" y2="230"/>
+<circle class="hit" style="animation-delay:2.48s" cx="911" cy="230" r="8"/>
+<circle cx="905" cy="178" r="10" fill="#fff"/>
+<text x="56" y="165" font-size="78" font-weight="700" letter-spacing="-2">Divyansh Rana</text>
+<text x="60" y="222" font-size="30">I build LLM systems,</text>
+<text x="60" y="262" font-size="30">measure them and improve them.</text>
+</svg>
